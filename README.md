@@ -1,5 +1,7 @@
 # BiasScope (unbiasedAI)
 
+**[🔥 Live App: biasscope.web.app](https://biasscope.web.app)**
+
 BiasScope is a sociotechnical AI auditing web app for tabular datasets and ML models. It combines deterministic fairness calculations with LLM-generated audit memos so teams can move from raw columns and outcome disparities to a structured deployment recommendation.
 
 The current prototype is strongest for pre-deployment audits of datasets and executable models. Users can upload a dataset or model, define the decision context, run the sociotechnical waterfall, inspect proxy and fairness risks, review governance readiness, chat with an audit copilot, and export a machine-readable audit trail.
